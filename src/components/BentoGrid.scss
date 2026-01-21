@@ -1,0 +1,31 @@
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+grid-template-rows: 220px 32px 220px;
+  grid-template-areas:
+    "one   two   three"
+    "four  two   six"
+    "four  five  six";
+  gap: 20px;
+  padding: 20px;
+}
+
+.card-1 { grid-area: one; }
+.card-2 { grid-area: two; }
+.card-3 { grid-area: three; }
+.card-4 { grid-area: four; }
+.card-5 { grid-area: five; }
+.card-6 { grid-area: six; }
+
+
+@media (max-width: 900px) {
+  .bento-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .bento-grid {
+    grid-template-columns: 1fr;
+  }
+}
